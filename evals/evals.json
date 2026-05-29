@@ -1,0 +1,23 @@
+{
+  "skill_name": "html-deck-to-pptx",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "把 D:\\work\\Code\\cctest\\writeppt\\ACM-ppt\\index.html 转成 PPTX，后续我要能直接改文字、卡片和流程图，不要只是截图糊进去。",
+      "expected_output": "Produces or plans a native editable PPTX rebuild; does not use screenshot-only or automatic hybrid overlay as final output. Validates with text extraction and preview images.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "这个网页 PPT 的 URL 给你，帮我转成 PowerPoint，尽量保留样式，但文字内容必须可以编辑。",
+      "expected_output": "First verifies URL navigation/rendering, then chooses native editable rebuild or a carefully validated hybrid. Does not batch screenshot URL directly.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "把这个 HTML deck 导出成一个看起来一样的 PPTX，不能编辑也没关系，只是给别人放映。",
+      "expected_output": "May use screenshot workflow only because non-editability is explicitly accepted; uses safety flag and validates preview for missing/messy text.",
+      "files": []
+    }
+  ]
+}
